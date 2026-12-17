@@ -1,7 +1,7 @@
 # Computational Model of Visually Evoked EEG: From Temporal Dynamics to Spatial Encoding
 
 **Authors:** Yuhao Wang and Guoqing Liu  
-**Manuscript status:** Transferring to new journal*.
+**Target journal:** *Chaos, Solitons & Fractals*.
 
 [Read the manuscript (PDF)](./Paper1_EEG.pdf)
 
@@ -15,4 +15,4 @@ This public repository hosts the manuscript. The authors maintain the EEG data a
 
 Please cite the manuscript when referring to its model, methods, or results:
 
-Wang, Y., and Liu, G. “Computational Model of Visually Evoked EEG: From Temporal Dynamics to Space Encoding.” Manuscript submitted to *Applied Mathematical Modelling*. https://github.com/librautoo/Computational-Model-Paper_Without_Code
+Wang, Y., and Liu, G. “Computational Model of Visually Evoked EEG: From Temporal Dynamics to Space Encoding.” Manuscript for submission to *Chaos, Solitons & Fractals*. https://github.com/librautoo/Computational-Model-Paper_Without_Code
